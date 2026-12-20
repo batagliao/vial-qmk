@@ -1,0 +1,44 @@
+{
+  "keyboard_name": "Orbot",
+  "manufacturer": "Lucas Batagliao",
+  "maintainer": "qmk",
+  "usb": {
+    "vid": "0xFEED",
+    "pid": "0x0001",
+    "device_version": "1.0.0"
+  },
+  "processor": "RP2040",
+  "bootloader": "rp2040",
+  "features": {
+      "bootmagic": false,
+      "extrakey": true,
+      "mousekey": true,
+      "nkro": true
+    },
+  "matrix_pins": {
+    "direct": [
+      ["GP9", "GP12", "GP13"],
+      ["GP14", "GP15", "GP16"],
+      ["GP8", null, null]
+    ]
+  },
+  "encoder": {
+    "rotary": [
+      {"pin_a": "GP7", "pin_b": "GP6"}
+    ]
+  },
+  "i2c": {
+      "driver": "I2CD1",
+      "sda_pin": "GP2",
+      "scl_pin": "GP3"
+    },
+  "layouts": {
+    "LAYOUT": {
+      "layout": [
+        {"matrix": [0, 0], "x": 0, "y": 0}, {"matrix": [0, 1], "x": 1, "y": 0}, {"matrix": [0, 2], "x": 2, "y": 0},
+        {"matrix": [1, 0], "x": 0, "y": 1}, {"matrix": [1, 1], "x": 1, "y": 1}, {"matrix": [1, 2], "x": 2, "y": 1},
+        {"matrix": [2, 0], "x": 1, "y": 2.5}
+      ]
+    }
+  }
+}
